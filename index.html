@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>OutfitMuse</title>
+
+<style>
+
+body{
+font-family: Arial;
+text-align:center;
+background:#f5f5f5;
+}
+
+h1{
+color:#d63384;
+}
+
+.container{
+background:white;
+padding:30px;
+width:400px;
+margin:auto;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+background:#d63384;
+color:white;
+border:none;
+padding:10px 20px;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ad2165;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>OutfitMuse</h1>
+
+<div class="container">
+
+<p>Sube tu foto</p>
+
+<input type="file">
+
+<p>Elige color base</p>
+
+<select id="color">
+
+<option>negro</option>
+<option>blanco</option>
+<option>rojo</option>
+<option>azul</option>
+<option>beige</option>
+
+</select>
+
+<br><br>
+
+<button onclick="generar()">Generar Outfit</button>
+
+<h3 id="resultado"></h3>
+
+</div>
+
+<script>
+
+function generar(){
+
+let color=document.getElementById("color").value;
+
+let resultado=document.getElementById("resultado");
+
+if(color=="negro"){
+
+resultado.innerHTML=
+"Blusa blanca<br>Falda negra<br>Zapatos rojos<br>Bolso negro<br>Accesorios dorados";
+
+}
+
+else if(color=="blanco"){
+
+resultado.innerHTML=
+"Blusa blanca<br>Pantalón azul<br>Zapatos beige<br>Bolso marrón<br>Accesorios dorados";
+
+}
+
+else if(color=="rojo"){
+
+resultado.innerHTML=
+"Blusa negra<br>Falda roja<br>Zapatos negros<br>Bolso negro<br>Accesorios plateados";
+
+}
+
+else if(color=="azul"){
+
+resultado.innerHTML=
+"Blusa blanca<br>Pantalón azul<br>Zapatos blancos<br>Bolso gris<br>Accesorios plateados";
+
+}
+
+else{
+
+resultado.innerHTML=
+"Blusa blanca<br>Pantalón beige<br>Zapatos café<br>Bolso marrón<br>Accesorios dorados";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
